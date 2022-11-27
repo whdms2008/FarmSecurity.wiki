@@ -4,7 +4,7 @@
 > ✔️ Main PM <br>
 ✔️ TEAM-AI PL<br>
 ✔️ TEAM-AI Sub PA<br>
-✔️ 논문 주저자<br>
+✔️ 논문(AI를 이용한 농작물 피해 완화 시스템) 주저자<br>
 
 📚 __프로젝트 수행 역할__ <br>
 > ✔️ 전체 프로젝트 Main 기획<br>
@@ -80,6 +80,7 @@
 ✔️ Jira 관리<br>
 ✔️ TEAM-AI Main PA<br>
 ✔️ TEAM-AI Sub PL<br>
+✔️ 논문(영상인식에서 전처리 유무 및 환경변화에 따른 객체 인식률 비교) 주저자<br>
 
 📚 __프로젝트 수행 역할__ <br>
 > ✔️ 이미지 Dataset 수집 & 위치값 추출 Main 담당<br>
